@@ -1,0 +1,13 @@
+# Direct imports used by src/ and app/streamlit_app.py
+numpy
+pandas
+scikit-image
+trimesh
+matplotlib
+scikit-learn
+joblib
+torch
+streamlit
+
+# Transitive scientific dependency of scikit-image / scikit-learn
+scipy

@@ -1,0 +1,36 @@
+{
+  "bootstrap_seed": 20261029,
+  "bootstrap_replicates": 2000,
+  "interval": "2.5th and 97.5th percentiles of paired geometry-cluster bootstrap estimates",
+  "stratification": "True class; original class proportions retained",
+  "unit_of_resampling": "Exact voxel geometry_hash",
+  "cohorts": {
+    "clean_test": {
+      "samples": 1200,
+      "distinct_geometries": 414
+    },
+    "boundary": {
+      "samples": 800,
+      "distinct_geometries": 38
+    }
+  },
+  "deep_runs": [
+    "pointnet_512_rotation",
+    "pointnet_1024_rotation",
+    "pointnet_2048_rotation",
+    "pointnet_2048_no_rotation",
+    "pointnetpp_512_rotation",
+    "pointnetpp_1024_rotation",
+    "pointnetpp_2048_rotation",
+    "pointnetpp_2048_no_rotation"
+  ],
+  "new_training_performed": false,
+  "input_metrics_consistent_with_predictions": true,
+  "multiple_comparison_adjustment": false,
+  "limitations": [
+    "One training seed per configuration",
+    "One fresh rotation per particle",
+    "No completed deep geometry-grouped evaluations",
+    "No real-particle validation"
+  ]
+}

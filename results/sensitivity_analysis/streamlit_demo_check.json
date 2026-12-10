@@ -1,0 +1,19 @@
+{
+  "model": "pointnetpp_2048_no_rotation",
+  "sample_id": "spherical_01700",
+  "source": "Built-in labeled original test example",
+  "known_label": "spherical",
+  "predicted_label": "spherical",
+  "softmax_score": 0.8811700940132141,
+  "class_scores": {
+    "spherical": 0.8811700940132141,
+    "angular": 0.04212524741888046,
+    "elongated": 0.04355926439166069,
+    "platy": 0.033145371824502945
+  },
+  "correct": true,
+  "points": 2048,
+  "saved_test_accuracy": 0.9991666666666666,
+  "saved_boundary_accuracy": 0.87875,
+  "interpretation": "One illustrative inference using the same helper as app.py; not an independent accuracy measurement."
+}

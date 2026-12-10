@@ -1,0 +1,17 @@
+{
+  "model": "pointnet",
+  "points": 1024,
+  "epochs": 150,
+  "batch_size": 32,
+  "patience": 20,
+  "no_rotation": false,
+  "seed": 42,
+  "device": "cpu",
+  "run_name": null,
+  "limit_per_class": null,
+  "metadata": "data/full/metadata.csv",
+  "resume": true,
+  "parameters": 3466189,
+  "training_samples": 5600,
+  "validation_samples": 1200
+}

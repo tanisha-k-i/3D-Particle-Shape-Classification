@@ -1,0 +1,23 @@
+cohort,method,n,distinct_geometries,correct,accuracy,accuracy_bootstrap_lo,accuracy_bootstrap_hi,present_class_macro_f1,note
+clean_test,threshold_fixed,1200,414,1150,0.9583333333333334,0.9308011741457736,0.9754481760555271,0.9583547637502072,Four true classes
+clean_test,threshold_tuned,1200,414,1199,0.9991666666666666,0.9975,1.0,0.9991666643518454,Four true classes
+clean_test,random_forest,1200,414,1200,1.0,1.0,1.0,1.0,Four true classes
+clean_test,pointnet_512_rotation,1200,414,1200,1.0,1.0,1.0,1.0,Four true classes
+clean_test,pointnet_1024_rotation,1200,414,1197,0.9975,0.9941666666666666,1.0,0.9974999374984375,Four true classes
+clean_test,pointnet_2048_rotation,1200,414,1199,0.9991666666666666,0.9970583884441351,1.0,0.9991666643518454,Four true classes
+clean_test,pointnet_2048_no_rotation,1200,414,1199,0.9991666666666666,0.996937826783606,1.0,0.9991666643518454,Four true classes
+clean_test,pointnetpp_512_rotation,1200,414,1199,0.9991666666666666,0.9975,1.0,0.9991666643518454,Four true classes
+clean_test,pointnetpp_1024_rotation,1200,414,1200,1.0,1.0,1.0,1.0,Four true classes
+clean_test,pointnetpp_2048_rotation,1200,414,1199,0.9991666666666666,0.9975,1.0,0.9991666643518454,Four true classes
+clean_test,pointnetpp_2048_no_rotation,1200,414,1199,0.9991666666666666,0.9975,1.0,0.9991666643518454,Four true classes
+boundary,threshold_fixed,800,38,2,0.0025,0.0,0.007299536859179577,0.004975124378109453,Only elongated and platy true classes
+boundary,threshold_tuned,800,38,800,1.0,1.0,1.0,1.0,Only elongated and platy true classes
+boundary,random_forest,800,38,641,0.80125,0.6764525485797336,0.9240463647425544,0.8773323984262398,Only elongated and platy true classes
+boundary,pointnet_512_rotation,800,38,579,0.72375,0.6261606696475369,0.8233314525996502,0.8092099889517963,Only elongated and platy true classes
+boundary,pointnet_1024_rotation,800,38,598,0.7475,0.652618774065414,0.8454744511905642,0.8310408844388819,Only elongated and platy true classes
+boundary,pointnet_2048_rotation,800,38,421,0.52625,0.5050875526229145,0.5529398722071323,0.5528645142267433,Only elongated and platy true classes
+boundary,pointnet_2048_no_rotation,800,38,466,0.5825,0.5400627760551757,0.6330298108696061,0.6460150097774959,Only elongated and platy true classes
+boundary,pointnetpp_512_rotation,800,38,678,0.8475,0.7814741245851912,0.9125735299017078,0.909668335419274,Only elongated and platy true classes
+boundary,pointnetpp_1024_rotation,800,38,668,0.835,0.7688065834578536,0.9024693740413775,0.9011976047904191,Only elongated and platy true classes
+boundary,pointnetpp_2048_rotation,800,38,501,0.62625,0.5701734212277627,0.6879713083548517,0.7052951186963601,Only elongated and platy true classes
+boundary,pointnetpp_2048_no_rotation,800,38,703,0.87875,0.8208818234727538,0.9345162123336632,0.9270433149632393,Only elongated and platy true classes

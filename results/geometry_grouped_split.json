@@ -1,0 +1,27 @@
+{
+  "seed": 42,
+  "method": "70/15/15 of unique voxel hashes within each class; sample counts need not be balanced",
+  "counts": {
+    "angular": {
+      "test": 301,
+      "train": 1401,
+      "validation": 298
+    },
+    "elongated": {
+      "test": 428,
+      "train": 1420,
+      "validation": 152
+    },
+    "platy": {
+      "test": 264,
+      "train": 1506,
+      "validation": 230
+    },
+    "spherical": {
+      "test": 460,
+      "train": 1347,
+      "validation": 193
+    }
+  },
+  "exact_geometry_overlap": 0
+}

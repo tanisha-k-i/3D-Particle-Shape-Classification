@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Large raw data (download from Google Drive; see data/README.md)
+data/raw/
+
+# Point clouds and voxel volumes assembled by src/import_split_data.py
+data/full/pointclouds/
+data/full/volumes/
+data/boundary/pointclouds/
+data/boundary/volumes/
+
+# Legacy submission archives
+*.zip
+Submission*/
+
+# Resumable training state (best weights are kept in models/)
+results/*/last_checkpoint.pt

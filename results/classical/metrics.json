@@ -1,0 +1,464 @@
+{
+  "clean_test": {
+    "threshold_fixed": {
+      "accuracy": 0.9583333333333334,
+      "macro_f1": 0.9583547637502072,
+      "macro_f1_present_classes": 0.9583547637502072,
+      "classification_report": {
+        "spherical": {
+          "precision": 0.9523809523809523,
+          "recall": 1.0,
+          "f1-score": 0.975609756097561,
+          "support": 300.0
+        },
+        "angular": {
+          "precision": 0.890625,
+          "recall": 0.95,
+          "f1-score": 0.9193548387096774,
+          "support": 300.0
+        },
+        "elongated": {
+          "precision": 1.0,
+          "recall": 0.89,
+          "f1-score": 0.9417989417989417,
+          "support": 300.0
+        },
+        "platy": {
+          "precision": 1.0,
+          "recall": 0.9933333333333333,
+          "f1-score": 0.9966555183946488,
+          "support": 300.0
+        },
+        "accuracy": 0.9583333333333334,
+        "macro avg": {
+          "precision": 0.9607514880952381,
+          "recall": 0.9583333333333333,
+          "f1-score": 0.9583547637502072,
+          "support": 1200.0
+        },
+        "weighted avg": {
+          "precision": 0.9607514880952381,
+          "recall": 0.9583333333333334,
+          "f1-score": 0.9583547637502073,
+          "support": 1200.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          300,
+          0,
+          0,
+          0
+        ],
+        [
+          15,
+          285,
+          0,
+          0
+        ],
+        [
+          0,
+          33,
+          267,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          298
+        ]
+      ],
+      "labels": [
+        "spherical",
+        "angular",
+        "elongated",
+        "platy"
+      ]
+    },
+    "threshold_tuned": {
+      "accuracy": 0.9991666666666666,
+      "macro_f1": 0.9991666643518454,
+      "macro_f1_present_classes": 0.9991666643518454,
+      "classification_report": {
+        "spherical": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 300.0
+        },
+        "angular": {
+          "precision": 1.0,
+          "recall": 0.9966666666666667,
+          "f1-score": 0.998330550918197,
+          "support": 300.0
+        },
+        "elongated": {
+          "precision": 0.9966777408637874,
+          "recall": 1.0,
+          "f1-score": 0.9983361064891847,
+          "support": 300.0
+        },
+        "platy": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 300.0
+        },
+        "accuracy": 0.9991666666666666,
+        "macro avg": {
+          "precision": 0.9991694352159468,
+          "recall": 0.9991666666666666,
+          "f1-score": 0.9991666643518454,
+          "support": 1200.0
+        },
+        "weighted avg": {
+          "precision": 0.9991694352159468,
+          "recall": 0.9991666666666666,
+          "f1-score": 0.9991666643518454,
+          "support": 1200.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          300,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          299,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          300,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          300
+        ]
+      ],
+      "labels": [
+        "spherical",
+        "angular",
+        "elongated",
+        "platy"
+      ]
+    },
+    "random_forest": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "macro_f1_present_classes": 1.0,
+      "classification_report": {
+        "spherical": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 300.0
+        },
+        "angular": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 300.0
+        },
+        "elongated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 300.0
+        },
+        "platy": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 300.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1200.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 1200.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          300,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          300,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          300,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          300
+        ]
+      ],
+      "labels": [
+        "spherical",
+        "angular",
+        "elongated",
+        "platy"
+      ]
+    },
+    "threshold_rf_agreement": 0.9991666666666666
+  },
+  "boundary": {
+    "threshold_fixed": {
+      "accuracy": 0.0025,
+      "macro_f1": 0.0024875621890547263,
+      "macro_f1_present_classes": 0.004975124378109453,
+      "classification_report": {
+        "spherical": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "angular": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "elongated": {
+          "precision": 1.0,
+          "recall": 0.005,
+          "f1-score": 0.009950248756218905,
+          "support": 400.0
+        },
+        "platy": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 400.0
+        },
+        "accuracy": 0.0025,
+        "macro avg": {
+          "precision": 0.25,
+          "recall": 0.00125,
+          "f1-score": 0.0024875621890547263,
+          "support": 800.0
+        },
+        "weighted avg": {
+          "precision": 0.5,
+          "recall": 0.0025,
+          "f1-score": 0.004975124378109453,
+          "support": 800.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          398,
+          2,
+          0
+        ],
+        [
+          0,
+          400,
+          0,
+          0
+        ]
+      ],
+      "labels": [
+        "spherical",
+        "angular",
+        "elongated",
+        "platy"
+      ]
+    },
+    "threshold_tuned": {
+      "accuracy": 1.0,
+      "macro_f1": 0.5,
+      "macro_f1_present_classes": 1.0,
+      "classification_report": {
+        "spherical": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "angular": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "elongated": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 400.0
+        },
+        "platy": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 400.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+          "precision": 0.5,
+          "recall": 0.5,
+          "f1-score": 0.5,
+          "support": 800.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1-score": 1.0,
+          "support": 800.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          400,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          400
+        ]
+      ],
+      "labels": [
+        "spherical",
+        "angular",
+        "elongated",
+        "platy"
+      ]
+    },
+    "random_forest": {
+      "accuracy": 0.80125,
+      "macro_f1": 0.4386661992131199,
+      "macro_f1_present_classes": 0.8773323984262398,
+      "classification_report": {
+        "spherical": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "angular": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 0.0
+        },
+        "elongated": {
+          "precision": 1.0,
+          "recall": 0.99,
+          "f1-score": 0.9949748743718593,
+          "support": 400.0
+        },
+        "platy": {
+          "precision": 1.0,
+          "recall": 0.6125,
+          "f1-score": 0.7596899224806202,
+          "support": 400.0
+        },
+        "accuracy": 0.80125,
+        "macro avg": {
+          "precision": 0.5,
+          "recall": 0.400625,
+          "f1-score": 0.4386661992131199,
+          "support": 800.0
+        },
+        "weighted avg": {
+          "precision": 1.0,
+          "recall": 0.80125,
+          "f1-score": 0.8773323984262398,
+          "support": 800.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          396,
+          0
+        ],
+        [
+          0,
+          155,
+          0,
+          245
+        ]
+      ],
+      "labels": [
+        "spherical",
+        "angular",
+        "elongated",
+        "platy"
+      ]
+    },
+    "threshold_rf_agreement": 0.80125
+  }
+}

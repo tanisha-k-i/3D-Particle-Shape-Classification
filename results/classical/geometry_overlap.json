@@ -1,0 +1,12 @@
+{
+  "unique_geometries": 2075,
+  "unique_geometries_per_class": {
+    "angular": 1954,
+    "elongated": 60,
+    "platy": 52,
+    "spherical": 9
+  },
+  "total_samples": 8000,
+  "test_geometries_also_in_training": 916,
+  "boundary_geometries_also_in_training": 205
+}

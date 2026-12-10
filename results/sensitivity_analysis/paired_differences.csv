@@ -1,0 +1,9 @@
+cohort,first,second,accuracy_difference_pp,paired_bootstrap_lo_pp,paired_bootstrap_hi_pp
+clean_test,pointnetpp_2048_no_rotation,pointnetpp_2048_rotation,0.0,0.0,0.0
+clean_test,pointnetpp_2048_no_rotation,pointnetpp_1024_rotation,-0.08333333333333526,-0.24999999999999467,0.0
+clean_test,pointnetpp_2048_no_rotation,random_forest,-0.08333333333333526,-0.24999999999999467,0.0
+clean_test,threshold_tuned,pointnetpp_2048_no_rotation,0.0,-0.24999999999999467,0.24999999999999467
+boundary,pointnetpp_2048_no_rotation,pointnetpp_2048_rotation,25.250000000000007,22.524658754282875,28.299876513684463
+boundary,pointnetpp_2048_no_rotation,pointnetpp_1024_rotation,4.375000000000007,0.8608461149779996,8.506619447338029
+boundary,pointnetpp_2048_no_rotation,random_forest,7.750000000000002,0.5576065656517735,15.11372130489682
+boundary,threshold_tuned,pointnetpp_2048_no_rotation,12.124999999999996,6.5483787666336735,17.91181765272461

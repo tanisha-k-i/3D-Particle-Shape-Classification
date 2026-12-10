@@ -1,0 +1,5 @@
+{
+  "best_validation_macro_f1": 1.0,
+  "epochs_completed": 23,
+  "checkpoint": "/Users/tanishakumari/Desktop/3D Particle Shape Classification/models/pointnet_2048_no_rotation.pt"
+}
