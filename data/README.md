@@ -53,16 +53,15 @@ That is 17,600 `.npy` files in total.
 
 ## Downloading the full dataset from Google Drive
 
-The raw dataset is too large for GitHub and is distributed through Google Drive.
-The public Drive URL has **not** been provided in this repository; the project
-owner must add it before publication.
+The raw dataset is too large for GitHub and is distributed through Google Drive:
+[project dataset folder](https://drive.google.com/drive/folders/1HonyWuZXP89e_hFgJkT0Zg4ykk0cmgJB?usp=drive_link).
 
 ```bash
 # 1. Download the four folders from Google Drive.
-#    DRIVE_FOLDER_URL is the shared folder containing Training_Data,
-#    Validation_Data, Testing_Data and Boundary_Data.
+#    The shared folder contains Training_Data, Validation_Data,
+#    Testing_Data and Boundary_Data.
 pip install gdown
-export DRIVE_FOLDER_URL="<GOOGLE_DRIVE_FOLDER_URL>"
+export DRIVE_FOLDER_URL="https://drive.google.com/drive/folders/1HonyWuZXP89e_hFgJkT0Zg4ykk0cmgJB"
 gdown --folder "$DRIVE_FOLDER_URL" -O data/raw
 
 # 2. Assemble the layout expected by the scripts.

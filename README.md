@@ -350,13 +350,12 @@ Not tracked because of size:
 - the raw point clouds and voxel volumes (about 1.2 GB in this workspace, and
   larger when complete).
 
-The raw arrays are distributed through Google Drive. **The public Drive URL has
-not been provided in this repository yet; the project owner must add it before
-publication.**
+The raw arrays are distributed through Google Drive:
+[project dataset folder](https://drive.google.com/drive/folders/1HonyWuZXP89e_hFgJkT0Zg4ykk0cmgJB?usp=drive_link).
 
 ```bash
 pip install gdown
-export DRIVE_FOLDER_URL="<GOOGLE_DRIVE_FOLDER_URL>"
+export DRIVE_FOLDER_URL="https://drive.google.com/drive/folders/1HonyWuZXP89e_hFgJkT0Zg4ykk0cmgJB"
 gdown --folder "$DRIVE_FOLDER_URL" -O data/raw
 python src/import_split_data.py data/raw
 ```
@@ -398,6 +397,7 @@ restored. See [data/README.md](data/README.md) for the expected layout.
 │   ├── DATASET_CARD.md
 │   ├── DATASET_CARD_project57.md
 │   ├── 3D Particle Shape classification.pdf
+│   ├── 3D Particle Shape Classification Report.pdf
 │   └── Preprint Article.docx
 ├── results/
 │   ├── comparison.csv
@@ -512,6 +512,7 @@ scripts are kept unchanged for provenance and will need that folder to run.
 - [PROJECT_REPORT.md](reports/PROJECT_REPORT.md)
 - [DATASET_CARD.md](reports/DATASET_CARD.md)
 - [3D Particle Shape classification.pdf](reports/3D%20Particle%20Shape%20classification.pdf)
+- [3D Particle Shape Classification Report.pdf](reports/3D%20Particle%20Shape%20Classification%20Report.pdf)
 - [Preprint Article.docx](reports/Preprint%20Article.docx)
 - [Sensitivity analysis summary](results/sensitivity_analysis/README.md)
 - [Original README](archive/ORIGINAL_README.md)
